@@ -1,0 +1,17 @@
+.cursos {
+  display: flex;
+  gap: var(--espaco);
+  align-items: flex-start;
+}
+
+.conteudo {
+  flex: 1;
+  min-width: 0;
+}
+
+@media (max-width: 640px) {
+  .cursos {
+    flex-direction: column;
+    align-items: stretch;
+  }
+}

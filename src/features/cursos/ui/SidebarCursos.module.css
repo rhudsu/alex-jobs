@@ -1,0 +1,78 @@
+.sidebar {
+  width: 260px;
+  flex-shrink: 0;
+  background: var(--cor-superficie);
+  border: 1px solid var(--cor-borda);
+  border-radius: var(--raio);
+  padding: 12px;
+  transition: width 0.2s ease;
+}
+
+.recolhida {
+  width: 72px;
+}
+
+.alternar {
+  width: 100%;
+  margin-bottom: 12px;
+  padding: 6px 8px;
+  font: inherit;
+  background: var(--cor-fundo);
+  color: var(--cor-texto);
+  border: 1px solid var(--cor-borda);
+  border-radius: var(--raio);
+  cursor: pointer;
+}
+
+.lista {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.link {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px;
+  border-radius: var(--raio);
+  text-decoration: none;
+}
+
+.link:hover {
+  background: var(--cor-fundo);
+}
+
+.ativo {
+  background: var(--cor-fundo);
+  font-weight: 600;
+  outline: 2px solid var(--cor-primaria);
+}
+
+.numero {
+  display: inline-grid;
+  place-items: center;
+  min-width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: var(--cor-primaria);
+  color: var(--cor-primaria-texto);
+  font-size: 0.875rem;
+}
+
+.somenteLeitor {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+@media (max-width: 640px) {
+  .sidebar,
+  .recolhida {
+    width: 100%;
+  }
+}

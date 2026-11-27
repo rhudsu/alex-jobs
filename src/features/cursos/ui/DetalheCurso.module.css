@@ -1,0 +1,18 @@
+.detalhe {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.detalhe h2 {
+  font-size: 1.125rem;
+  margin-bottom: 4px;
+}
+
+.carga {
+  color: var(--cor-texto-suave);
+}
+
+.lista {
+  padding-left: 20px;
+}
