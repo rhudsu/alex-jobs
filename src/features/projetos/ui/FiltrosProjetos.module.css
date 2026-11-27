@@ -1,0 +1,27 @@
+.filtros {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--espaco);
+  margin: calc(var(--espaco) * 1.5) 0 var(--espaco);
+}
+
+.campo {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  flex: 1;
+  min-width: 180px;
+  font-weight: 600;
+  font-size: 0.875rem;
+}
+
+.campo input,
+.campo select {
+  font: inherit;
+  font-weight: 400;
+  padding: 8px 10px;
+  border: 1px solid var(--cor-borda);
+  border-radius: var(--raio);
+  background: var(--cor-superficie);
+  color: var(--cor-texto);
+}

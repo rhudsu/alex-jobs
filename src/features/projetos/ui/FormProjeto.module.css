@@ -1,0 +1,15 @@
+.titulo {
+  font-size: 1.125rem;
+  margin-bottom: 12px;
+}
+
+.linha {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--espaco);
+  align-items: flex-start;
+}
+
+.botao {
+  margin-top: var(--espaco);
+}
