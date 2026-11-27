@@ -1,0 +1,80 @@
+.grade {
+  display: grid;
+  grid-template-columns: minmax(280px, 1fr) minmax(280px, 1.2fr);
+  gap: var(--espaco);
+  align-items: start;
+  margin-top: var(--espaco);
+}
+
+.formulario {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.formulario h2,
+.grade h2 {
+  font-size: 1.125rem;
+  margin-bottom: 8px;
+}
+
+.formulario button {
+  margin-top: 12px;
+}
+
+.erro {
+  color: var(--cor-erro);
+  font-size: 0.875rem;
+}
+
+.sucesso {
+  color: var(--cor-primaria);
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+.vazio {
+  color: var(--cor-texto-suave);
+}
+
+.mural {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.cartao {
+  border: 1px solid var(--cor-borda);
+  border-radius: var(--raio);
+  padding: 12px;
+}
+
+.cabecalhoCartao {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+  margin-bottom: 4px;
+}
+
+.cabecalhoCartao time {
+  margin-left: auto;
+  font-size: 0.875rem;
+  color: var(--cor-texto-suave);
+}
+
+.etiqueta {
+  font-size: 0.75rem;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: var(--cor-fundo);
+  border: 1px solid var(--cor-borda);
+}
+
+@media (max-width: 720px) {
+  .grade {
+    grid-template-columns: 1fr;
+  }
+}
