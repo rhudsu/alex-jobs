@@ -1,0 +1,30 @@
+.campo {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  flex: 1;
+  min-width: 180px;
+}
+
+.rotulo {
+  font-weight: 600;
+  font-size: 0.875rem;
+}
+
+.controle {
+  font: inherit;
+  padding: 8px 10px;
+  border: 1px solid var(--cor-borda);
+  border-radius: var(--raio);
+  background: var(--cor-superficie);
+  color: var(--cor-texto);
+}
+
+.invalido {
+  border: 2px solid var(--cor-erro);
+}
+
+.erro {
+  color: var(--cor-erro);
+  font-size: 0.875rem;
+}

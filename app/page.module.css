@@ -1,0 +1,15 @@
+.titulo {
+  font-size: 1.75rem;
+  margin-bottom: 4px;
+}
+
+.subtitulo {
+  color: var(--cor-texto-suave);
+  margin-bottom: calc(var(--espaco) * 1.5);
+}
+
+.grade {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: var(--espaco);
+}

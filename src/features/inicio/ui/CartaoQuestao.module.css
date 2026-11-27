@@ -1,0 +1,24 @@
+.cartao {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.numero {
+  font-size: 0.875rem;
+  color: var(--cor-texto-suave);
+}
+
+.titulo {
+  font-size: 1.125rem;
+}
+
+.descricao {
+  flex: 1;
+  color: var(--cor-texto-suave);
+}
+
+.link {
+  font-weight: 600;
+  color: var(--cor-primaria);
+}
