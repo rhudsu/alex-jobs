@@ -1,0 +1,38 @@
+.barra {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+  padding: 12px var(--espaco);
+  margin: var(--espaco) 0;
+  border: 2px solid var(--cor-primaria);
+  border-radius: var(--raio);
+  background: var(--cor-superficie);
+}
+
+.rotuloBarra {
+  font-weight: 700;
+  margin-right: auto;
+}
+
+.mural h2 {
+  font-size: 1.25rem;
+  margin-bottom: 12px;
+}
+
+.lista {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.lista h3 {
+  font-size: 1.0625rem;
+}
+
+.meta {
+  font-size: 0.875rem;
+  color: var(--cor-texto-suave);
+  margin-bottom: 6px;
+}

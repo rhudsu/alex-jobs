@@ -1,0 +1,30 @@
+▲ Next.js 16.4.6 (Turbopack)
+✓ Running next.config.mjs took 13ms
+  Creating an optimized production build ...
+> Build error occurred
+Error: Turbopack build failed with 2 errors:
+./src/features/portal/data/comunicadosService.js:1:1
+Error: You're importing a module that depends on "server-only". This API is only available in Server Components in the App Router, but you are using it in the Pages Router.
+    Learn more: https://nextjs.org/docs/app/building-your-application/rendering/server-components
+> 1 | import "server-only";
+    | ^^^^^^^^^^^^^^^^^^^^^
+  2 |
+  3 | const comunicadosInternos = [
+  4 |   {
+Ecmascript file had an error
+Import traces:
+  Server Component:
+    ./src/features/portal/data/comunicadosService.js
+    ./app/portal/page.js
+  Client Component Browser:
+    ./src/features/portal/data/comunicadosService.js [Client Component Browser]
+    ./app/teste-vazamento/page.js [Client Component Browser]
+    ./app/teste-vazamento/page.js [Server Component]
+  Client Component SSR:
+    ./src/features/portal/data/comunicadosService.js [Client Component SSR]
+    ./app/teste-vazamento/page.js [Client Component SSR]
+    ./app/teste-vazamento/page.js [Server Component]
+./src/features/portal/data/comunicadosService.js:1:1
+Error: 'server-only' cannot be imported from a Client Component module
+> 1 | import "server-only";
+    | ^^^^^^^^^^^^^^^^^^^^^
