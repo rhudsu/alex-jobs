@@ -1,0 +1,82 @@
+.grade {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: var(--espaco);
+  margin-top: var(--espaco);
+}
+
+.bloco h2 {
+  font-size: 1.125rem;
+  margin-bottom: 12px;
+}
+
+.metricas {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+}
+
+.metrica {
+  border: 1px solid var(--cor-borda);
+  border-radius: var(--raio);
+  padding: 12px;
+  text-align: center;
+  min-height: 84px;
+}
+
+.metrica dt {
+  font-size: 0.875rem;
+  color: var(--cor-texto-suave);
+}
+
+.metrica dd {
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+.tabela {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.tabela th,
+.tabela td {
+  text-align: left;
+  padding: 6px 8px;
+  border-bottom: 1px solid var(--cor-borda);
+}
+
+.carregando {
+  color: var(--cor-texto-suave);
+  font-size: 0.875rem;
+  margin-bottom: 8px;
+}
+
+.linhaSkeleton,
+.metricaSkeleton {
+  background: linear-gradient(90deg, var(--cor-borda) 25%, var(--cor-fundo) 50%, var(--cor-borda) 75%);
+  background-size: 200% 100%;
+  animation: brilho 1.2s ease-in-out infinite;
+}
+
+.linhaSkeleton {
+  height: 14px;
+  border-radius: 7px;
+  margin-bottom: 10px;
+}
+
+@keyframes brilho {
+  from {
+    background-position: 200% 0;
+  }
+  to {
+    background-position: -200% 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .linhaSkeleton,
+  .metricaSkeleton {
+    animation: none;
+  }
+}
