@@ -59,6 +59,10 @@ A evidência de que o `server-only` barra o import do serviço da Questão 5 num
 
 O projeto usa Next.js 16. O `create-next-app` dessa versão liga `cacheComponents` por padrão, que muda o modelo de cache e de prefetch. Ele foi desligado em `next.config.mjs` para que as rotas sigam o comportamento clássico do App Router cobrado no enunciado: `loading.js`, `Suspense`, `<Link prefetch>` e `revalidatePath`.
 
-## Documentação de uso de IA
+## Documentação de uso de IA e respostas
 
-As fichas obrigatórias ficam em [`docs/ficha-ia/`](docs/ficha-ia/README.md), uma por questão.
+Tudo o que é documentação da entrega fica dentro de `docs/`:
+
+- [`docs/ficha-ia/`](docs/ficha-ia/README.md): as fichas de uso de IA, uma por questão prática: `questao-1.md`, `questao-2.md`, `questao-3.md`, `questao-4.md` e `questao-5.md`.
+- [`docs/parte-1-respostas.md`](docs/parte-1-respostas.md): as respostas da Parte I (questões objetivas), com a justificativa de cada uma.
+- [`docs/evidencias/`](docs/evidencias/q5-barreira-server-only.txt): o log de build que comprova a barreira `server-only` da Questão 5.
